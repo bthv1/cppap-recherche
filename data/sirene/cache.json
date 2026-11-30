@@ -802023,6 +802023,7 @@
     "histoires ordinaires editions|35": "531151946",
     "honfleur infos|14": "817506371",
     "horizon durable|92": "823492806",
+    "horizons 237 group media|93": "130298284",
     "horizons metamedia|19": "832140560",
     "horizons|28": "378845374",
     "hospimedia|59": "439125741",
@@ -802142,6 +802143,7 @@
     "jlj presse|92": "445134620",
     "john libbey eurotext plc|94": "982935876",
     "john libbey eurotext|94": "982935876",
+    "jordanne fm|15": "332523802",
     "jour de courses editions|75": "498635853",
     "journal albert|63": "910893122",
     "journal chretien|17": "880467717",
@@ -802529,6 +802531,7 @@
     "lokomodo|78": "509198602",
     "lot et garonne presse|47": "452879539",
     "lou sourgentin|06": "413079872",
+    "loubris simon|75": "512835752",
     "lourdes cancer esperance|65": "343597670",
     "lr presse|56": "381289719",
     "ls medianord sanson|59": "398796086",
@@ -802630,6 +802633,7 @@
     "mediatico|75": "792958902",
     "mediavinoinfo|75": "884873514",
     "mediavivant|13": "910929967",
+    "meelton|72": "100131432",
     "mehr licht|69": "881519656",
     "melting book|92": "804314862",
     "memogo|13": "988362653",
@@ -802709,6 +802713,7 @@
     "natura sciences|91": "883234510",
     "nature progres pour notre sante et celle de la terre|30": "312272503",
     "neo basket|29": "800076325",
+    "nesali|75": "102449543",
     "net media europe|75": "498647882",
     "net square digital|75": "879437564",
     "netcancer|75": "804635563",
@@ -805014,6 +805019,76 @@
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
+    "100131432": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.13Z",
+        "activite_principale_naf25": "58.12Y",
+        "complements": {},
+        "date_creation": "2026-01-21",
+        "date_mise_a_jour": "2026-11-30T10:05:02",
+        "date_mise_a_jour_insee": "2026-11-24T15:55:23.998",
+        "date_mise_a_jour_rne": "2026-11-25T20:00:02",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1974",
+            "date_de_naissance": "1974-03",
+            "nom": "ASAD-SYED",
+            "prenoms": "MOURTAZA",
+            "qualite": "Directeur Général",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "denomination": "THE LITTLE WHITE BIRD",
+            "qualite": "Président de SAS",
+            "siren": "980899397",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 2,
+        "etat_administratif": "A",
+        "nature_juridique": "5710",
+        "nom_complet": "MEELTON",
+        "nom_raison_sociale": "MEELTON",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.13Z",
+          "activite_principale_naf25": "58.12Y",
+          "adresse": "9 RUE NATIONALE 72000 LE MANS",
+          "caractere_employeur": "N",
+          "code_postal": "72000",
+          "commune": "72181",
+          "date_creation": "2026-01-21",
+          "date_debut_activite": "2026-11-23",
+          "departement": "72",
+          "etat_administratif": "A",
+          "latitude": "48.0006579006463",
+          "libelle_commune": "LE MANS",
+          "libelle_voie": "NATIONALE",
+          "longitude": "0.198404588460402",
+          "numero_voie": "9",
+          "region": "52",
+          "siret": "10013143200013",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "100131432",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN",
+        "tva": [
+          "FR52100131432"
+        ]
+      },
+      "resolved_at": "2026-11-30",
+      "score": 1.0,
+      "siren": "100131432",
+      "siret_declare": "10013143200013",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
     "100220995": {
       "candidates": [],
       "confidence": "siret",
@@ -805691,6 +805766,61 @@
       "score": 1.0,
       "siren": "102325560",
       "siret_declare": "10232556000013",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "102449543": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "90.03B",
+        "activite_principale_naf25": "90.11Y",
+        "complements": {
+          "est_association": true,
+          "est_ess": true,
+          "identifiant_association": "W751281632"
+        },
+        "date_creation": "2025-11-16",
+        "date_mise_a_jour": "2026-11-30T10:07:46",
+        "date_mise_a_jour_insee": "2026-03-16T08:10:21",
+        "dirigeants": [],
+        "dirigeants_total": 0,
+        "etat_administratif": "A",
+        "nature_juridique": "9220",
+        "nom_complet": "NESALI",
+        "nom_raison_sociale": "NESALI",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "R",
+        "siege": {
+          "activite_principale": "90.03B",
+          "activite_principale_naf25": "90.11Y",
+          "adresse": "20 RUE TCHAIKOVSKI 75018 PARIS",
+          "caractere_employeur": "N",
+          "code_postal": "75018",
+          "commune": "75118",
+          "date_creation": "2025-11-16",
+          "date_debut_activite": "2025-11-16",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.8950634579349",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "TCHAIKOVSKI",
+          "longitude": "2.36501950195028",
+          "numero_voie": "20",
+          "region": "11",
+          "siret": "10244954300010",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "102449543",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN"
+      },
+      "resolved_at": "2026-11-30",
+      "score": 1.0,
+      "siren": "102449543",
+      "siret_declare": "10244954300010",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
@@ -806450,6 +806580,61 @@
       "score": 1.0,
       "siren": "130009186",
       "siret_declare": "13000918600011",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "130298284": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "complements": {
+          "est_association": true,
+          "est_ess": true,
+          "identifiant_association": "W931032251"
+        },
+        "date_creation": "2026-09-14",
+        "date_mise_a_jour": "2026-11-30T10:16:59",
+        "date_mise_a_jour_insee": "2026-10-06T13:18:08",
+        "dirigeants": [],
+        "dirigeants_total": 0,
+        "etat_administratif": "A",
+        "nature_juridique": "9220",
+        "nom_complet": "HORIZONS 237 GROUP MEDIA",
+        "nom_raison_sociale": "HORIZONS 237 GROUP MEDIA",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "132 AVENUE JEAN-BAPTISTE CLEMENT 93430 VILLETANEUSE",
+          "caractere_employeur": "O",
+          "code_postal": "93430",
+          "commune": "93079",
+          "date_creation": "2026-09-14",
+          "date_debut_activite": "2026-10-01",
+          "departement": "93",
+          "etat_administratif": "A",
+          "latitude": "48.9541101729918",
+          "libelle_commune": "VILLETANEUSE",
+          "libelle_voie": "JEAN-BAPTISTE CLEMENT",
+          "longitude": "2.33742402069883",
+          "numero_voie": "132",
+          "region": "11",
+          "siret": "13029828400014",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "AVENUE"
+        },
+        "siren": "130298284",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN"
+      },
+      "resolved_at": "2026-11-30",
+      "score": 1.0,
+      "siren": "130298284",
+      "siret_declare": "13029828400014",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
@@ -820206,6 +820391,85 @@
       "score": 1.0,
       "siren": "332263821",
       "siret_declare": "33226382100016",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "332523802": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "60.10Z",
+        "activite_principale_naf25": "60.10Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "est_ess": true,
+          "liste_idcc": [
+            "1922"
+          ]
+        },
+        "date_creation": "1985-01-01",
+        "date_mise_a_jour": "2026-11-30T10:55:08",
+        "date_mise_a_jour_insee": "2025-12-06T05:44:43",
+        "date_mise_a_jour_rne": "2026-09-29T11:20:20",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1987",
+            "date_de_naissance": "1987-10",
+            "nom": "COMBELLES",
+            "prenoms": "REMY",
+            "qualite": "Gérant",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2022": {
+            "ca": 0,
+            "resultat_net": 1080
+          }
+        },
+        "nature_juridique": "5458",
+        "nom_complet": "JORDANNE FM",
+        "nom_raison_sociale": "JORDANNE FM",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "60.10Z",
+          "activite_principale_naf25": "60.10Y",
+          "adresse": "3 RUE DE CLAIRVIVRE 15000 AURILLAC",
+          "caractere_employeur": "O",
+          "code_postal": "15000",
+          "commune": "15014",
+          "date_creation": "1985-01-01",
+          "date_debut_activite": "2022-01-01",
+          "departement": "15",
+          "etat_administratif": "A",
+          "latitude": "44.922167165",
+          "libelle_commune": "AURILLAC",
+          "libelle_voie": "DE CLAIRVIVRE",
+          "longitude": "2.4423583078",
+          "numero_voie": "3",
+          "region": "84",
+          "siret": "33252380200012",
+          "tranche_effectif_salarie": "02",
+          "type_voie": "RUE"
+        },
+        "siren": "332523802",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "02",
+        "tva": [
+          "FR41332523802"
+        ]
+      },
+      "resolved_at": "2026-11-30",
+      "score": 1.0,
+      "siren": "332523802",
+      "siret_declare": "33252380200012",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
@@ -889473,6 +889737,70 @@
       "score": 1.0,
       "siren": "512727595",
       "siret_declare": "51272759500013",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "512835752": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "70.21Z",
+        "activite_principale_naf25": "73.30Y",
+        "annee_categorie_entreprise": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "est_entrepreneur_individuel": true
+        },
+        "date_creation": "2009-05-28",
+        "date_mise_a_jour": "2026-11-30T11:38:19",
+        "date_mise_a_jour_insee": "2025-12-06T09:44:22",
+        "date_mise_a_jour_rne": "2026-08-31T22:45:25",
+        "dirigeants": [
+          {
+            "nom": "LOUBRIS",
+            "prenoms": "SIMON",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "nature_juridique": "1000",
+        "nom_complet": "SIMON LOUBRIS",
+        "nombre_etablissements": 2,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "M",
+        "siege": {
+          "activite_principale": "70.21Z",
+          "activite_principale_naf25": "73.30Y",
+          "adresse": "20 RUE BOINOD 75018 PARIS",
+          "caractere_employeur": "N",
+          "code_postal": "75018",
+          "commune": "75118",
+          "date_creation": "2022-04-01",
+          "date_debut_activite": "2022-04-01",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.892821404",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "BOINOD",
+          "longitude": "2.3505883688",
+          "numero_voie": "20",
+          "region": "11",
+          "siret": "51283575200035",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "512835752",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN",
+        "tva": [
+          "FR65512835752"
+        ]
+      },
+      "resolved_at": "2026-11-30",
+      "score": 1.0,
+      "siren": "512835752",
+      "siret_declare": "51283575200035",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
