@@ -349697,6 +349697,129 @@
       "siren": "750884793",
       "strategy": "nom"
     },
+    "guadeloupe plus|75": {
+      "candidates": [
+        {
+          "adresse": "BUREAU 326 59 RUE DE PONTHIEU 75008 PARIS",
+          "departement": "75",
+          "etat_administratif": "A",
+          "nature_juridique": "5499",
+          "nom": "GUADELOUPE PLUS (G+)",
+          "score": 1.0,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 1.0
+          },
+          "siren": "750884793"
+        },
+        {
+          "adresse": "C/O CELIA ALBERI-PICORD LIEU-DIT PLA IMPASSE GASTON AUBERY 97122 BAIE-MAHAULT",
+          "departement": "971",
+          "etat_administratif": "A",
+          "nature_juridique": "5710",
+          "nom": "POLE COMMUNICATION - GUADELOUPE PLUS",
+          "score": 0.611,
+          "score_parts": {
+            "bonus_obtenu": 0.05,
+            "bonus_possible": 0.25,
+            "nom": 0.748
+          },
+          "siren": "830764353"
+        },
+        {
+          "adresse": "10 RUE DE RIEUX 44000 NANTES",
+          "departement": "44",
+          "etat_administratif": "A",
+          "nature_juridique": "6220",
+          "nom": "CENTRE DE CONSEIL ET DE SERVICE -CCS",
+          "score": 0.2034,
+          "score_parts": {
+            "bonus_obtenu": 0.05,
+            "bonus_possible": 0.25,
+            "nom": 0.2045
+          },
+          "siren": "504514555"
+        }
+      ],
+      "confidence": "certain",
+      "departement": "75",
+      "editeur": "Guadeloupe plus",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480"
+          ]
+        },
+        "date_creation": "2012-03-30",
+        "date_mise_a_jour": "2026-12-14T09:15:59",
+        "date_mise_a_jour_insee": "2025-12-06T05:37:33",
+        "date_mise_a_jour_rne": "2026-09-24T17:58:00",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1981",
+            "date_de_naissance": "1981-06",
+            "nom": "FLEMING",
+            "prenoms": "LEILA TESSA",
+            "qualite": "Gérant",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2014": {
+            "ca": 512438,
+            "resultat_net": 32542
+          }
+        },
+        "nature_juridique": "5499",
+        "nom_complet": "GUADELOUPE PLUS (G+)",
+        "nom_raison_sociale": "GUADELOUPE PLUS",
+        "nombre_etablissements": 4,
+        "nombre_etablissements_ouverts": 2,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "BUREAU 326 59 RUE DE PONTHIEU 75008 PARIS",
+          "caractere_employeur": "N",
+          "code_postal": "75008",
+          "commune": "75108",
+          "complement_adresse": "BUREAU 326",
+          "date_creation": "2022-07-27",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.872151733",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "DE PONTHIEU",
+          "longitude": "2.3049326823",
+          "numero_voie": "59",
+          "region": "11",
+          "siret": "75088479300043",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "sigle": "G+",
+        "siren": "750884793",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "01",
+        "tva": [
+          "FR14750884793"
+        ]
+      },
+      "forme_juridique": "SARL",
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "750884793",
+      "strategy": "nom+departement"
+    },
     "guang hua|94": {
       "candidates": [
         {
@@ -423747,6 +423870,174 @@
       "siren": "351182209",
       "strategy": "nom+departement"
     },
+    "la liberte de l est|88": {
+      "candidates": [
+        {
+          "adresse": "3 PLACE GENERAL DE GAULLE 88000 EPINAL",
+          "departement": "88",
+          "etat_administratif": "A",
+          "nature_juridique": "5599",
+          "nom": "SOCIETE D'EDITION DU JOURNAL LA LIBERTE DE L'EST (LLDE)",
+          "score": 0.789,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 0.7187
+          },
+          "siren": "305850752"
+        },
+        {
+          "adresse": "25 CHEMIN DU HAUT D'ANOULD 88100 SAINT-DIE-DES-VOSGES",
+          "departement": "88",
+          "etat_administratif": "A",
+          "nature_juridique": "1000",
+          "nom": "CORINNE WEISS PETIT (WEISS)",
+          "score": 0.438,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.3173
+          },
+          "siren": "802917633"
+        },
+        {
+          "adresse": "10 RUE DE RIEUX 44000 NANTES",
+          "departement": "44",
+          "etat_administratif": "A",
+          "nature_juridique": "6220",
+          "nom": "CENTRE DE CONSEIL ET DE SERVICE -CCS",
+          "score": 0.3154,
+          "score_parts": {
+            "bonus_obtenu": 0.05,
+            "bonus_possible": 0.25,
+            "nom": 0.3539
+          },
+          "siren": "504514555"
+        }
+      ],
+      "confidence": "incertain",
+      "departement": "88",
+      "editeur": "LA LIBERTE DE L'EST",
+      "entreprise": {
+        "activite_principale": "58.13Z",
+        "activite_principale_naf25": "58.12Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "GE",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "0693",
+            "0781",
+            "1480"
+          ]
+        },
+        "date_creation": "1958-01-01",
+        "date_mise_a_jour": "2026-12-14T09:22:19",
+        "date_mise_a_jour_insee": "2026-12-09T10:00:38.990",
+        "date_mise_a_jour_rne": "2026-12-09T10:01:24",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1974",
+            "date_de_naissance": "1974-10",
+            "nom": "CORBINEAU",
+            "prenoms": "GILLES FRANÇOIS",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1968",
+            "date_de_naissance": "1968-02",
+            "nom": "GOURMELEN",
+            "prenoms": "SOPHIE ANDREE DOMINIQUE",
+            "qualite": "Président du conseil d’administration",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1971",
+            "date_de_naissance": "1971-03",
+            "nom": "MAHIEU",
+            "prenoms": "CHRISTOPHE JEAN CLAUDE",
+            "qualite": "Directeur Général",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1982",
+            "date_de_naissance": "1982-10",
+            "nom": "MAITRE",
+            "prenoms": "PAULINE MARIE ARLETTE",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1972",
+            "date_de_naissance": "1972-05",
+            "nom": "MANZANO-PEREZ (PARIS)",
+            "prenoms": "DELPHINE SIMONE",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "denomination": "SOCIETE DU JOURNAL L'EST REPUBLICAIN",
+            "qualite": "Administrateur",
+            "siren": "756802328",
+            "type_dirigeant": "personne morale"
+          },
+          {
+            "denomination": "KPMG SA",
+            "qualite": "Commissaire aux comptes titulaire",
+            "siren": "775726417",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 7,
+        "etat_administratif": "A",
+        "finances": {
+          "2025": {
+            "ca": 15891614,
+            "resultat_net": -779682
+          }
+        },
+        "nature_juridique": "5599",
+        "nom_complet": "SOCIETE D'EDITION DU JOURNAL LA LIBERTE DE L'EST (LLDE)",
+        "nom_raison_sociale": "SOCIETE D'EDITION DU JOURNAL LA LIBERTE DE L'EST",
+        "nombre_etablissements": 11,
+        "nombre_etablissements_ouverts": 5,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.13Z",
+          "activite_principale_naf25": "58.12Y",
+          "adresse": "3 PLACE GENERAL DE GAULLE 88000 EPINAL",
+          "caractere_employeur": "O",
+          "code_postal": "88000",
+          "commune": "88160",
+          "date_creation": "2026-12-01",
+          "departement": "88",
+          "etat_administratif": "A",
+          "latitude": "48.17867201382992",
+          "libelle_commune": "EPINAL",
+          "libelle_voie": "GENERAL DE GAULLE",
+          "longitude": "6.442004958411855",
+          "numero_voie": "3",
+          "region": "44",
+          "siret": "30585075200117",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "PLACE"
+        },
+        "sigle": "LLDE",
+        "siren": "305850752",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "21",
+        "tva": [
+          "FR71305850752"
+        ]
+      },
+      "forme_juridique": "SA",
+      "resolved_at": "2026-12-14",
+      "score": 0.789,
+      "siren": "305850752",
+      "strategy": "nom+departement"
+    },
     "la libre belgique|": {
       "candidates": [
         {
@@ -429320,6 +429611,143 @@
       "resolved_at": "2026-08-03",
       "score": 0.9109,
       "siren": "387498603",
+      "strategy": "nom+departement"
+    },
+    "la tribune nouvelle|31": {
+      "candidates": [
+        {
+          "adresse": "2 RUE DU GENERAL DE BOISSIEU 75015 PARIS",
+          "departement": "75",
+          "etat_administratif": "A",
+          "nature_juridique": "5710",
+          "nom": "LA TRIBUNE NOUVELLE",
+          "score": 0.85,
+          "score_parts": {
+            "bonus_obtenu": 0.1,
+            "bonus_possible": 0.25,
+            "nom": 1.0
+          },
+          "siren": "749814604"
+        },
+        {
+          "adresse": "PRADETTE CHEMIN DE LA TRIBUNE 31110 MOUSTAJON",
+          "departement": "31",
+          "etat_administratif": "A",
+          "nature_juridique": "5499",
+          "nom": "SOCIETE NOUVELLE ROUGE SEGUELA",
+          "score": 0.5744,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.4992
+          },
+          "siren": "534260930"
+        },
+        {
+          "adresse": "ZI MARCLAN 31600 MURET",
+          "departement": "31",
+          "etat_administratif": "A",
+          "nature_juridique": "5599",
+          "nom": "SOCIETE NOUVELLE ROUGE-SEGUELA",
+          "score": 0.5744,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.4992
+          },
+          "siren": "424841146"
+        }
+      ],
+      "confidence": "probable",
+      "departement": "31",
+      "editeur": "LA TRIBUNE NOUVELLE",
+      "entreprise": {
+        "activite_principale": "18.11Z",
+        "activite_principale_naf25": "18.11Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "GE",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "egapro_renseignee": true,
+          "liste_idcc": [
+            "0086",
+            "1480"
+          ]
+        },
+        "date_creation": "2012-02-01",
+        "date_mise_a_jour": "2026-12-14T09:14:33",
+        "date_mise_a_jour_insee": "2026-07-09T16:35:30",
+        "date_mise_a_jour_rne": "2026-09-24T17:43:11",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1980",
+            "date_de_naissance": "1980-05",
+            "nom": "DE FRANCQUEVILLE (HATEMOGLU)",
+            "prenoms": "TATIANA",
+            "qualite": "Directeur Général",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1976",
+            "date_de_naissance": "1976-08",
+            "nom": "TORTORA",
+            "prenoms": "JEAN-CHRISTOPHE",
+            "qualite": "Président de SAS",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "denomination": "KPMG S.A.",
+            "qualite": "Commissaire aux comptes titulaire",
+            "siren": "775726417",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 3,
+        "etat_administratif": "A",
+        "finances": {
+          "2025": {
+            "ca": 16521659,
+            "resultat_net": -13293528
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "LA TRIBUNE NOUVELLE",
+        "nom_raison_sociale": "LA TRIBUNE NOUVELLE",
+        "nombre_etablissements": 7,
+        "nombre_etablissements_ouverts": 3,
+        "section_activite_principale": "C",
+        "siege": {
+          "activite_principale": "18.11Z",
+          "activite_principale_naf25": "18.11Y",
+          "adresse": "2 RUE DU GENERAL DE BOISSIEU 75015 PARIS",
+          "caractere_employeur": "N",
+          "code_postal": "75015",
+          "commune": "75115",
+          "date_creation": "2025-01-13",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.8366544823527",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "DU GENERAL DE BOISSIEU",
+          "longitude": "2.27391709712659",
+          "numero_voie": "2",
+          "region": "11",
+          "siret": "74981460400064",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "749814604",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "22",
+        "tva": [
+          "FR50749814604"
+        ]
+      },
+      "forme_juridique": "SAS",
+      "resolved_at": "2026-12-14",
+      "score": 0.85,
+      "siren": "749814604",
       "strategy": "nom+departement"
     },
     "la trousse correzienne|19": {
@@ -516599,6 +517027,16 @@
       "score": 0.0,
       "strategy": "aucune"
     },
+    "micro canap|86": {
+      "candidates": [],
+      "confidence": "aucun",
+      "departement": "86",
+      "editeur": "MICRO CANAP'",
+      "forme_juridique": "EIRL",
+      "resolved_at": "2026-12-14",
+      "score": 0.0,
+      "strategy": "aucune"
+    },
     "micro info|75": {
       "candidates": [
         {
@@ -552633,6 +553071,189 @@
       "score": 0.0,
       "strategy": "aucune"
     },
+    "nouvelle sa la vie ouvriere|93": {
+      "candidates": [
+        {
+          "adresse": "CASE 600 263 RUE DE PARIS 93100 MONTREUIL",
+          "departement": "93",
+          "etat_administratif": "A",
+          "nature_juridique": "5599",
+          "nom": "NOUVELLE SOCIETE ANONYME LA VIE OUVRIERE",
+          "score": 0.8754,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 0.8339
+          },
+          "siren": "562039776"
+        }
+      ],
+      "confidence": "probable",
+      "departement": "93",
+      "editeur": "NOUVELLE SA LA VIE OUVRIERE",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480",
+            "3230"
+          ]
+        },
+        "date_creation": "1956-01-01",
+        "date_mise_a_jour": "2026-12-14T09:09:19",
+        "date_mise_a_jour_insee": "2025-12-06T09:27:42",
+        "date_mise_a_jour_rne": "2026-09-24T16:12:22",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1979",
+            "date_de_naissance": "1979-10",
+            "nom": "BOUABDELLAH",
+            "prenoms": "ABDELAZIZ",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1979",
+            "date_de_naissance": "1979-05",
+            "nom": "BRUN",
+            "prenoms": "LAURENT",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1973",
+            "date_de_naissance": "1973-10",
+            "nom": "ELIEZ",
+            "prenoms": "JACQUES",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1978",
+            "date_de_naissance": "1978-01",
+            "nom": "GOMEZ",
+            "prenoms": "LAETITIA HÉLÈNE ANDRÉE",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1976",
+            "date_de_naissance": "1976-09",
+            "nom": "GRIMAUD",
+            "prenoms": "CÉDRIC",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1966",
+            "date_de_naissance": "1966-06",
+            "nom": "JACQUELIN",
+            "prenoms": "LAURENT",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1971",
+            "date_de_naissance": "1971-05",
+            "nom": "LALYS",
+            "prenoms": "DENIS",
+            "qualite": "Président du conseil d’administration",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1950",
+            "date_de_naissance": "1950-03",
+            "nom": "MARIE",
+            "prenoms": "JEAN PAUL",
+            "qualite": "Commissaire aux comptes suppléant",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1969",
+            "date_de_naissance": "1969-09",
+            "nom": "PAGNIER",
+            "prenoms": "LAURENT ROBERT DESIRE",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1966",
+            "date_de_naissance": "1966-05",
+            "nom": "PASQUALI",
+            "prenoms": "PATRICIA",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1974",
+            "date_de_naissance": "1974-04",
+            "nom": "ROBERT",
+            "prenoms": "CEDRIC ANDRE GHISLAIN MARCEL",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1978",
+            "date_de_naissance": "1978-08",
+            "nom": "ROUSSEAUX",
+            "prenoms": "AGNES MARIE BERNADETTE",
+            "qualite": "Directeur Général",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 13,
+        "etat_administratif": "A",
+        "finances": {
+          "2025": {
+            "ca": 5782410,
+            "resultat_net": 345461
+          }
+        },
+        "nature_juridique": "5599",
+        "nom_complet": "NOUVELLE SOCIETE ANONYME LA VIE OUVRIERE",
+        "nom_raison_sociale": "NOUVELLE SOCIETE ANONYME LA VIE OUVRIERE",
+        "nombre_etablissements": 2,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "CASE 600 263 RUE DE PARIS 93100 MONTREUIL",
+          "caractere_employeur": "O",
+          "code_postal": "93100",
+          "commune": "93048",
+          "complement_adresse": "CASE 600",
+          "date_creation": "1993-10-28",
+          "departement": "93",
+          "etat_administratif": "A",
+          "latitude": "48.8535699839599",
+          "libelle_commune": "MONTREUIL",
+          "libelle_voie": "DE PARIS",
+          "longitude": "2.41661487220002",
+          "numero_voie": "263",
+          "region": "11",
+          "siret": "56203977600025",
+          "tranche_effectif_salarie": "21",
+          "type_voie": "RUE"
+        },
+        "siren": "562039776",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "21",
+        "tva": [
+          "FR59562039776"
+        ]
+      },
+      "forme_juridique": "SA",
+      "resolved_at": "2026-12-14",
+      "score": 0.8754,
+      "siren": "562039776",
+      "strategy": "nom+departement"
+    },
     "nouvelle societe anonyme la vie ouvriere|93": {
       "candidates": [
         {
@@ -584579,6 +585200,121 @@
       "resolved_at": "2026-08-03",
       "score": 1.0,
       "siren": "484393921",
+      "strategy": "nom+departement"
+    },
+    "paysan breton|22": {
+      "candidates": [
+        {
+          "adresse": "18 RUE DE LA CROIX MEROVINGIENNE 22190 PLERIN",
+          "departement": "22",
+          "etat_administratif": "A",
+          "nature_juridique": "5710",
+          "nom": "STE JOURNAL PAYSAN BRETON PUBLIC ANNEXES (PAYSAN BRETON AGRI PRESSE)",
+          "score": 0.846,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 0.7947
+          },
+          "siren": "495480154"
+        },
+        {
+          "adresse": "18 RUE DE LA CROIX MEROVINGIENNE 22190 PLERIN",
+          "departement": "22",
+          "etat_administratif": "C",
+          "nature_juridique": "5710",
+          "nom": "AGRI PRESSE",
+          "score": 0.3875,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.25
+          },
+          "siren": "351589320"
+        }
+      ],
+      "confidence": "incertain",
+      "departement": "22",
+      "editeur": "PAYSAN BRETON",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480",
+            "3230"
+          ]
+        },
+        "date_creation": "1954-01-01",
+        "date_mise_a_jour": "2026-12-14T10:16:26",
+        "date_mise_a_jour_insee": "2025-12-06T06:05:13",
+        "date_mise_a_jour_rne": "2026-09-24T01:26:55",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1963",
+            "date_de_naissance": "1963-02",
+            "nom": "LEHUGER",
+            "prenoms": "GERARD PAUL MARIE",
+            "qualite": "Président de SAS",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "denomination": "PKF ARSILON COMMISSARIAT AUX COMPTES",
+            "qualite": "Commissaire aux comptes titulaire",
+            "siren": "811599406",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 2,
+        "etat_administratif": "A",
+        "finances": {
+          "2024": {
+            "ca": 0,
+            "resultat_net": 2004
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "STE JOURNAL PAYSAN BRETON PUBLIC ANNEXES (PAYSAN BRETON AGRI PRESSE)",
+        "nom_raison_sociale": "STE JOURNAL PAYSAN BRETON PUBLIC ANNEXES",
+        "nombre_etablissements": 3,
+        "nombre_etablissements_ouverts": 2,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "18 RUE DE LA CROIX MEROVINGIENNE 22190 PLERIN",
+          "caractere_employeur": "O",
+          "code_postal": "22190",
+          "commune": "22187",
+          "date_creation": "2002-05-30",
+          "departement": "22",
+          "etat_administratif": "A",
+          "latitude": "48.530193864",
+          "libelle_commune": "PLERIN",
+          "libelle_voie": "DE LA CROIX MEROVINGIENNE",
+          "longitude": "-2.765323158",
+          "nom_commercial": "PAYSAN BRETON AGRI PRESSE",
+          "numero_voie": "18",
+          "region": "53",
+          "siret": "49548015400048",
+          "tranche_effectif_salarie": "11",
+          "type_voie": "RUE"
+        },
+        "siren": "495480154",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "11",
+        "tva": [
+          "FR58495480154"
+        ]
+      },
+      "forme_juridique": "SAS",
+      "resolved_at": "2026-12-14",
+      "score": 0.846,
+      "siren": "495480154",
       "strategy": "nom+departement"
     },
     "paysan du midi|34": {
@@ -617688,6 +618424,16 @@
       "siren": "511540585",
       "strategy": "nom+departement"
     },
+    "publi topex|75": {
+      "candidates": [],
+      "confidence": "aucun",
+      "departement": "75",
+      "editeur": "PUBLI TOPEX",
+      "forme_juridique": "SAS",
+      "resolved_at": "2026-12-14",
+      "score": 0.0,
+      "strategy": "aucune"
+    },
     "publiact|": {
       "candidates": [],
       "confidence": "aucun",
@@ -642816,6 +643562,155 @@
       "resolved_at": "2026-08-10",
       "score": 0.0,
       "strategy": "aucune"
+    },
+    "sadiar|12": {
+      "candidates": [
+        {
+          "adresse": "MAISON  DE L'AGRICULTURE 5 BD DU 122 EME RI 12000 RODEZ",
+          "departement": "12",
+          "etat_administratif": "A",
+          "nature_juridique": "5599",
+          "nom": "SOCIETE AVEYRONNAISE DE DIFFUSION DES INFORMATIONS AGRICOLES ET RURALES - SADIAR (SADIAR)",
+          "score": 1.0,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 1.0
+          },
+          "siren": "338714959"
+        },
+        {
+          "adresse": "3 IMPASSE DU CIMETIERE 12000 RODEZ",
+          "departement": "12",
+          "etat_administratif": "A",
+          "nature_juridique": "5499",
+          "nom": "SOCIETE AVEYRONNAISE DE DISTRIBUTION POUR L'INDUSTRIE ET L'AUTO MOBILE (SADIA)",
+          "score": 0.8818,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.9091
+          },
+          "siren": "304907918"
+        },
+        {
+          "adresse": "LD LA PETITE BUSSIERE 03350 LOUROUX-BOURBONNAIS",
+          "departement": "03",
+          "etat_administratif": "C",
+          "nature_juridique": "1000",
+          "nom": "SADIA DOSSENA",
+          "score": 0.3947,
+          "score_parts": {
+            "bonus_obtenu": 0.0,
+            "bonus_possible": 0.25,
+            "nom": 0.5263
+          },
+          "siren": "824521769"
+        }
+      ],
+      "confidence": "certain",
+      "departement": "12",
+      "editeur": "SADIAR",
+      "entreprise": {
+        "activite_principale": "47.62Z",
+        "activite_principale_naf25": "47.62Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "9999"
+          ]
+        },
+        "date_creation": "1986-10-01",
+        "date_mise_a_jour": "2026-12-14T09:56:12",
+        "date_mise_a_jour_insee": "2025-12-06T07:49:05",
+        "date_mise_a_jour_rne": "2026-09-29T12:15:06",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1955",
+            "date_de_naissance": "1955-06",
+            "nom": "BARRAU",
+            "prenoms": "DOMINIQUE GEORGES BERNARD",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1965",
+            "date_de_naissance": "1965-04",
+            "nom": "FAYEL",
+            "prenoms": "DOMINIQUE MAURICE",
+            "qualite": "Président du conseil d’administration",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1980",
+            "date_de_naissance": "1980-01",
+            "nom": "SAINT-AFFRE",
+            "prenoms": "LAURENT RAYMOND ELIE",
+            "qualite": "Administrateur",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "denomination": "GEC CONSEIL",
+            "qualite": "Commissaire aux comptes titulaire",
+            "siren": "418696589",
+            "type_dirigeant": "personne morale"
+          },
+          {
+            "denomination": "JEUNES AGRICULTEURS AVEYRON",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 5,
+        "etat_administratif": "A",
+        "finances": {
+          "2024": {
+            "ca": 791368,
+            "resultat_net": 66587
+          }
+        },
+        "nature_juridique": "5599",
+        "nom_complet": "SOCIETE AVEYRONNAISE DE DIFFUSION DES INFORMATIONS AGRICOLES ET RURALES - SADIAR (SADIAR)",
+        "nom_raison_sociale": "SOCIETE AVEYRONNAISE DE DIFFUSION DES INFORMATIONS AGRICOLES ET RURALES - SADIAR",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "G",
+        "siege": {
+          "activite_principale": "47.62Z",
+          "activite_principale_naf25": "47.62Y",
+          "adresse": "MAISON  DE L'AGRICULTURE 5 BD DU 122 EME RI 12000 RODEZ",
+          "caractere_employeur": "N",
+          "code_postal": "12000",
+          "commune": "12202",
+          "complement_adresse": "MAISON  DE L'AGRICULTURE",
+          "date_creation": "1986-10-01",
+          "departement": "12",
+          "etat_administratif": "A",
+          "latitude": "44.353142076",
+          "libelle_commune": "RODEZ",
+          "libelle_voie": "DU 122 EME RI",
+          "longitude": "2.5666775818",
+          "numero_voie": "5",
+          "region": "76",
+          "siret": "33871495900016",
+          "tranche_effectif_salarie": "01",
+          "type_voie": "BD"
+        },
+        "sigle": "SADIAR",
+        "siren": "338714959",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "01",
+        "tva": [
+          "FR49338714959"
+        ]
+      },
+      "forme_juridique": "SA",
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "338714959",
+      "strategy": "nom+departement"
     },
     "saec|": {
       "candidates": [
@@ -690497,6 +691392,16 @@
       "siren": "936380013",
       "strategy": "nom+departement"
     },
+    "societe d edition vosgienne de la presse agricole sevpa|88": {
+      "candidates": [],
+      "confidence": "aucun",
+      "departement": "88",
+      "editeur": "Société d'Edition Vosgienne de la Presse Agricole (SEVPA)",
+      "forme_juridique": "SARL",
+      "resolved_at": "2026-12-14",
+      "score": 0.0,
+      "strategy": "aucune"
+    },
     "societe d edition vosgienne de la presse agricole|88": {
       "candidates": [
         {
@@ -691350,6 +692255,128 @@
       "resolved_at": "2026-08-03",
       "score": 0.0,
       "strategy": "aucune"
+    },
+    "societe d editions rurales et agricoles de lorraine seral|54": {
+      "candidates": [
+        {
+          "adresse": "5 RUE DE LA VOLOGNE 54520 LAXOU",
+          "departement": "54",
+          "etat_administratif": "A",
+          "nature_juridique": "5499",
+          "nom": "SOCIETE D'EDITIONS RURALES ET AGRICOLES DE LORRAINE (SERAL)",
+          "score": 1.0,
+          "score_parts": {
+            "bonus_obtenu": 0.25,
+            "bonus_possible": 0.25,
+            "nom": 1.0
+          },
+          "siren": "332263821"
+        },
+        {
+          "adresse": "5 RUE DE LA VOLOGNE 54520 LAXOU",
+          "departement": "54",
+          "etat_administratif": "C",
+          "nature_juridique": "6220",
+          "nom": "AGRICULTURE RURALITE COMMUNIC LORRAINE (ARCOL)",
+          "score": 0.5763,
+          "score_parts": {
+            "bonus_obtenu": 0.15,
+            "bonus_possible": 0.25,
+            "nom": 0.5684
+          },
+          "siren": "389556226"
+        },
+        {
+          "adresse": "BATIMENT B 5 RUE DE LA VOLOGNE 54520 LAXOU",
+          "departement": "54",
+          "etat_administratif": "A",
+          "nature_juridique": "5710",
+          "nom": "TERROIR EST SAS",
+          "score": 0.3765,
+          "score_parts": {
+            "bonus_obtenu": 0.2,
+            "bonus_possible": 0.25,
+            "nom": 0.2353
+          },
+          "siren": "353492168"
+        }
+      ],
+      "confidence": "certain",
+      "departement": "54",
+      "editeur": "Société d'éditions rurales et agricoles de Lorraine - SERAL",
+      "entreprise": {
+        "activite_principale": "73.11Z",
+        "activite_principale_naf25": "73.11Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "9999"
+          ]
+        },
+        "date_creation": "1985-04-01",
+        "date_mise_a_jour": "2026-12-14T09:49:44",
+        "date_mise_a_jour_insee": "2025-12-06T06:49:16",
+        "date_mise_a_jour_rne": "2026-09-29T11:16:25",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1977",
+            "date_de_naissance": "1977-07",
+            "nom": "JENNESON",
+            "prenoms": "JEREMY CLAUDE",
+            "qualite": "Gérant",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2025": {
+            "ca": 803019,
+            "resultat_net": 23849
+          }
+        },
+        "nature_juridique": "5499",
+        "nom_complet": "SOCIETE D'EDITIONS RURALES ET AGRICOLES DE LORRAINE (SERAL)",
+        "nom_raison_sociale": "SOCIETE D'EDITIONS RURALES ET AGRICOLES DE LORRAINE",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "M",
+        "siege": {
+          "activite_principale": "73.11Z",
+          "activite_principale_naf25": "73.11Y",
+          "adresse": "5 RUE DE LA VOLOGNE 54520 LAXOU",
+          "caractere_employeur": "O",
+          "code_postal": "54520",
+          "commune": "54304",
+          "date_creation": "1985-04-01",
+          "departement": "54",
+          "etat_administratif": "A",
+          "latitude": "48.6962482932227",
+          "libelle_commune": "LAXOU",
+          "libelle_voie": "DE LA VOLOGNE",
+          "longitude": "6.13409334426845",
+          "numero_voie": "5",
+          "region": "44",
+          "siret": "33226382100016",
+          "tranche_effectif_salarie": "03",
+          "type_voie": "RUE"
+        },
+        "sigle": "SERAL",
+        "siren": "332263821",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "03",
+        "tva": [
+          "FR75332263821"
+        ]
+      },
+      "forme_juridique": "SARL",
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "332263821",
+      "strategy": "nom+departement"
     },
     "societe d editions specialisees|75": {
       "candidates": [
@@ -718698,6 +719725,99 @@
       "resolved_at": "2026-08-03",
       "score": 0.0,
       "strategy": "aucune"
+    },
+    "street press|93": {
+      "candidates": [
+        {
+          "adresse": "61 RUE DE LYON 75012 PARIS",
+          "departement": "75",
+          "etat_administratif": "A",
+          "nature_juridique": "5710",
+          "nom": "STREET PRESS",
+          "score": 0.85,
+          "score_parts": {
+            "bonus_obtenu": 0.1,
+            "bonus_possible": 0.25,
+            "nom": 1.0
+          },
+          "siren": "522306505"
+        }
+      ],
+      "confidence": "probable",
+      "departement": "93",
+      "editeur": "STREET PRESS",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480"
+          ]
+        },
+        "date_creation": "2010-05-10",
+        "date_mise_a_jour": "2026-12-14T10:45:10",
+        "date_mise_a_jour_insee": "2026-07-27T13:24:06",
+        "date_mise_a_jour_rne": "2026-09-24T09:13:18",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1983",
+            "date_de_naissance": "1983-04",
+            "nom": "MYARA",
+            "prenoms": "JONATHAN",
+            "qualite": "Président de SAS",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2023": {
+            "ca": 0,
+            "resultat_net": 27139
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "STREET PRESS",
+        "nom_raison_sociale": "STREET PRESS",
+        "nombre_etablissements": 5,
+        "nombre_etablissements_ouverts": 2,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "61 RUE DE LYON 75012 PARIS",
+          "caractere_employeur": "N",
+          "code_postal": "75012",
+          "commune": "75112",
+          "date_creation": "2025-09-09",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.8505598206006",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "DE LYON",
+          "longitude": "2.37013220239579",
+          "numero_voie": "61",
+          "region": "11",
+          "siret": "52230650500069",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "522306505",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "12",
+        "tva": [
+          "FR54522306505"
+        ]
+      },
+      "forme_juridique": "SAS",
+      "resolved_at": "2026-12-14",
+      "score": 0.85,
+      "siren": "522306505",
+      "strategy": "nom+departement"
     },
     "string letter publishing inc|": {
       "candidates": [],
@@ -801141,6 +802261,7 @@
     "armada concept|28": "444258917",
     "armen revue bretagne|29": "941724668",
     "arobiz|64": "490097888",
+    "arrault cloe|86": "978285179",
     "arret sur images loubiana|75": "499838266",
     "arretsurimages tv|75": "509267100",
     "art et societes|06": "831893805",
@@ -801289,7 +802410,7 @@
     "canal sud corsica|2A": "488886797",
     "cancan media|50": "980873491",
     "cancerodigest|63": "751014911",
-    "cap presse|": "941016628",
+    "cap presse|972": "941016628",
     "capa conseil|75": "750629560",
     "capa invest|75": "800898793",
     "capcore media|32": "808013338",
@@ -801600,6 +802721,7 @@
     "editair|78": "334504701",
     "editialis|92": "732030705",
     "edition 21|75": "397522657",
+    "edition diffusion presse sciences|91": "308392687",
     "edition et documentation parisienne|75": "835078957",
     "edition multimedia|78": "518900659",
     "edition presse hebdo|62": "389113333",
@@ -801863,6 +802985,7 @@
     "financiere de loisirs|37": "392238440",
     "finascope|75": "897953386",
     "fine fleur magazine|68": "949140719",
+    "finish line media|69": "998982763",
     "fixr|67": "853324267",
     "fjc edition|53": "815153424",
     "flaash|77": "977827872",
@@ -801877,6 +803000,7 @@
     "foutrement large editions|63": "478543473",
     "fpmedias|75": "904572245",
     "fracas|93": "985050897",
+    "franc comtoise presse edition|70": "335091443",
     "francaise ataxie de friedreich afaf|56": "519905830",
     "francaise d astronomie a f a|75": "308850882",
     "francaise des amis des chemins de fer afac|75": "784451692",
@@ -801935,6 +803059,7 @@
     "gaze|75": "884112285",
     "geek junior|81": "848914289",
     "gemini edition|45": "833615768",
+    "generation meta|75": "850621012",
     "generation numerique|92": "802762054",
     "geriamed|92": "340811488",
     "gestion e v|75": "838941714",
@@ -801985,7 +803110,7 @@
     "groupe sport fr|75": "429787229",
     "groupe top sud|17": "521500694",
     "gt editions|75": "502836513",
-    "guadeloupe plus|75": "750884793",
+    "guadeloupe plus|971": "750884793",
     "guang hua media|94": "330431081",
     "guardian news and media ltd|": "494939101",
     "guillaume robert|31": "500249974",
@@ -802018,6 +803143,7 @@
     "herodote net|75": "513838516",
     "heroes publishing|63": "452682776",
     "hforart|75": "808541270",
+    "hiboo|28": "820027779",
     "hima news|31": "488553249",
     "histoire militaire editions|91": "791167711",
     "histoire multimedi production|29": "500104740",
@@ -802264,7 +803390,6 @@
     "la lettre de galilee|34": "797397494",
     "la lettre du conseil|75": "980770614",
     "la lettre du musicien|75": "331173393",
-    "la liberte de l est|88": "305850752",
     "la maison des ingenieurs etp|75": "784646341",
     "la maison des possibles|29": "794616003",
     "la maison ecologique|35": "438943235",
@@ -802295,7 +803420,6 @@
     "la tribune auto com|78": "501626626",
     "la tribune de l art|75": "491543054",
     "la tribune des travailleurs|93": "824562094",
-    "la tribune nouvelle|31": "749814604",
     "la tribune nouvelle|75": "749814604",
     "la tribune|26": "301169421",
     "la vie bateliere|78": "521548792",
@@ -802333,6 +803457,7 @@
     "le journal de la haute marne|52": "391193208",
     "le journal de la photographie|75": "533271797",
     "le journal du centre|58": "571880301",
+    "le journal du palais|21": "015750243",
     "le journal info|75": "924185515",
     "le journal paroissial|87": "310998414",
     "le journal remiremontvallees com|88": "845095371",
@@ -802429,6 +803554,7 @@
     "les editions de l equerre|75": "530124213",
     "les editions de l homme nouveau|75": "692026347",
     "les editions de la furia|92": "981590979",
+    "les editions de la gazette|31": "560800385",
     "les editions de la presse specialisee|59": "582106787",
     "les editions de la rhf|75": "320238249",
     "les editions de la semaine|03": "480648062",
@@ -802645,7 +803771,6 @@
     "mesinfos|75": "949872428",
     "metropole var editions|83": "533856795",
     "mian media|75": "953364965",
-    "micro canap|86": "978285179",
     "midi presse|47": "306844598",
     "midinews|09": "488082561",
     "midol sport|31": "830390134",
@@ -802760,7 +803885,7 @@
     "nouvelle aquitaine culture scientifique technique et industrielle nacsti|33": "880805775",
     "nouvelle catalaunie|51": "397729096",
     "nouvelle republique du centre ouest|37": "584800122",
-    "nouvelle sa la vie ouvriere|93": "562039776",
+    "nouvelle societe anonyme la vie ouvriere|93": "562039776",
     "nouvelle societe de presse d audiovisuel et de communication nspac|93": "511168304",
     "nouvelle societe de presse d audiovisuel et de communication|93": "511168304",
     "nouvelles de loire atlantique publicite|44": "321512287",
@@ -802768,6 +803893,7 @@
     "nouvelles presses internationales|59": "348992181",
     "novadoxe|75": "793843822",
     "novastan france|75": "833376635",
+    "novendi|75": "662035773",
     "now velo publishing|49": "898645783",
     "nuit jour|75": "813428091",
     "numero presse|75": "418680054",
@@ -802808,6 +803934,7 @@
     "p a l|40": "518956461",
     "p b o initiatives presse|75": "394071328",
     "p e c ci|75": "391857562",
+    "p r editions|92": "389273962",
     "paillettes|40": "922830559",
     "pandacraft|75": "791461254",
     "pandou media|75": "830309886",
@@ -802838,7 +803965,6 @@
     "patna presse|30": "820620227",
     "patrimoni|12": "383073186",
     "paul langevin|75": "491863825",
-    "paysan breton|22": "495480154",
     "pbcsoft|81": "509766408",
     "pbe media|75": "852832625",
     "pc media|56": "393566625",
@@ -802936,7 +804062,6 @@
     "provita conseil|75": "408375558",
     "publi louvre|75": "491847851",
     "publi news|92": "330394834",
-    "publi topex|75": "662035773",
     "public media|86": "410924997",
     "public publishing|92": "982202699",
     "publications administrer|75": "702051343",
@@ -803040,7 +804165,6 @@
     "s p c editions|75": "432274181",
     "s2c|92": "813649571",
     "saabre|67": "521881201",
-    "sadiar|12": "338714959",
     "saeca|03": "403108905",
     "saecno|14": "341468247",
     "safrem societe africaine de realisation d evenementiel et de media|78": "504737750",
@@ -803110,6 +804234,7 @@
     "sick publishing|83": "834340085",
     "sid developpement|75": "408165157",
     "sid presse|75": "337484687",
+    "sidelnikova maria|92": "905040317",
     "silence ecologie alternatives et non violence|69": "344400106",
     "simon thollot paris lights up|75": "851067736",
     "sisteron journal|04": "992775601",
@@ -803176,6 +804301,7 @@
     "societe ardennaise de presse|59": "514952514",
     "societe ariegeoise de presse|09": "312366099",
     "societe aveyronnaise centre presse sacep|12": "325192003",
+    "societe aveyronnaise de diffusion des informations agricoles et rurales sadiar|12": "338714959",
     "societe cauchoise de presse et de publicite|76": "976680520",
     "societe centrale d aviculture de france|75": "784288060",
     "societe cherbourgeoise d editions|50": "775610686",
@@ -803201,6 +804327,7 @@
     "societe d edition de television par cable|92": "378558779",
     "societe d edition du bassin de l adour|64": "096680111",
     "societe d edition du flocon|62": "341002798",
+    "societe d edition du journal la liberte de l est|88": "305850752",
     "societe d edition du journal le travailleur catalan|66": "674200480",
     "societe d edition et d exploitation de supports|77": "722053477",
     "societe d edition et d informations agricoles et rurales la tourangelle|37": "950022954",
@@ -803214,7 +804341,7 @@
     "societe d edition la manche libre|50": "412907610",
     "societe d edition meusienne de la presse agricole sempa|55": "847180080",
     "societe d edition publique|92": "381683861",
-    "societe d edition vosgienne de la presse agricole sevpa|88": "332590199",
+    "societe d edition vosgienne de la presse agricole|88": "332590199",
     "societe d editions agricoles du bassin de l adour|64": "096680111",
     "societe d editions du commerce et de l industrie seci|13": "060801875",
     "societe d editions et de periodiques techniques|75": "552120180",
@@ -803223,7 +804350,7 @@
     "societe d editions et de publicites agricoles du departement de saone et loire sepasal|71": "686550245",
     "societe d editions publison plus|92": "389158775",
     "societe d editions rurales et agricoles de lorraine s e r a l|54": "332263821",
-    "societe d editions rurales et agricoles de lorraine seral|54": "332263821",
+    "societe d editions rurales et agricoles de lorraine|54": "332263821",
     "societe d editions rurales perigordines serp|24": "701980476",
     "societe d etudes numismatiques et archeologiques|75": "389652025",
     "societe d exploitation d un service d information sesi|92": "412916215",
@@ -803325,7 +804452,7 @@
     "soraya khireddine|75": "792707325",
     "sorocine|75": "901971416",
     "sos jeunesse|75": "775685506",
-    "soualiga editions|": "812809259",
+    "soualiga editions|978": "812809259",
     "sources management|75": "789543014",
     "spam societe de presse de l agglomeration de montpellier|34": "442087813",
     "sparkling|75": "432561728",
@@ -803341,9 +804468,10 @@
     "spot gym|75": "910281096",
     "spotlighted|73": "100774694",
     "springer verlag france editions medicales et scientifiques|75": "338911555",
+    "ste journal paysan breton public annexes|22": "495480154",
     "ste nouvelle depeche de l aube|10": "306348699",
     "stratedia|79": "394192298",
-    "street press|93": "522306505",
+    "street press|75": "522306505",
     "studio graphiques c chopat|88": "444615017",
     "studio venezzia medias|75": "442082368",
     "stup|34": "878878735",
@@ -803695,6 +804823,83 @@
       "score": 1.0,
       "siren": "014851950",
       "siret_declare": "01485195000015",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "015750243": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1281",
+            "1480"
+          ]
+        },
+        "date_creation": "1957-01-01",
+        "date_mise_a_jour": "2026-12-14T08:57:38",
+        "date_mise_a_jour_insee": "2025-12-06T10:55:00",
+        "date_mise_a_jour_rne": "2026-09-22T10:51:40",
+        "dirigeants": [
+          {
+            "denomination": "COMPAGNIE MOBILIÈRE DE GESTION DE PARTICIPATIONS",
+            "qualite": "Président de SAS",
+            "siren": "384434999",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2024": {
+            "ca": 1046965,
+            "resultat_net": 120412
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "LE JOURNAL DU PALAIS",
+        "nom_raison_sociale": "LE JOURNAL DU PALAIS",
+        "nombre_etablissements": 3,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "2 B AVENUE DE MARBOTTE 21000 DIJON",
+          "caractere_employeur": "O",
+          "code_postal": "21000",
+          "commune": "21231",
+          "date_creation": "2017-08-24",
+          "departement": "21",
+          "etat_administratif": "A",
+          "indice_repetition": "B",
+          "latitude": "47.3304128310588",
+          "libelle_commune": "DIJON",
+          "libelle_voie": "DE MARBOTTE",
+          "longitude": "5.052141885245",
+          "numero_voie": "2",
+          "region": "27",
+          "siret": "01575024300030",
+          "tranche_effectif_salarie": "03",
+          "type_voie": "AVENUE"
+        },
+        "siren": "015750243",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "03",
+        "tva": [
+          "FR04015750243"
+        ]
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "015750243",
+      "siret_declare": "01575024300030",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
@@ -904503,6 +905708,82 @@
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
+    "560800385": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480",
+            "1281"
+          ]
+        },
+        "date_creation": "1956-01-01",
+        "date_mise_a_jour": "2026-12-14T09:09:15",
+        "date_mise_a_jour_insee": "2026-06-12T15:32:34",
+        "date_mise_a_jour_rne": "2026-09-24T15:56:14",
+        "dirigeants": [
+          {
+            "denomination": "COMPAGNIE MOBILIÈRE DE GESTION DE PARTICIPATIONS",
+            "qualite": "Président de SAS",
+            "siren": "384434999",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2024": {
+            "ca": 548620,
+            "resultat_net": 12879
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "LES EDITIONS DE LA GAZETTE",
+        "nom_raison_sociale": "LES EDITIONS DE LA GAZETTE",
+        "nombre_etablissements": 2,
+        "nombre_etablissements_ouverts": 2,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "48 ALLEES JEAN JAURES 31000 TOULOUSE",
+          "caractere_employeur": "O",
+          "code_postal": "31000",
+          "commune": "31555",
+          "date_creation": "1956-01-01",
+          "departement": "31",
+          "etat_administratif": "A",
+          "latitude": "43.6067513921055",
+          "libelle_commune": "TOULOUSE",
+          "libelle_voie": "JEAN JAURES",
+          "longitude": "1.45076241279382",
+          "numero_voie": "48",
+          "region": "76",
+          "siret": "56080038500018",
+          "tranche_effectif_salarie": "02",
+          "type_voie": "ALLEES"
+        },
+        "siren": "560800385",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "02",
+        "tva": [
+          "FR90560800385"
+        ]
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "560800385",
+      "siret_declare": "56080038500018",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
     "562013524": {
       "candidates": [],
       "confidence": "siret",
@@ -949869,6 +951150,82 @@
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
+    "820027779": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "63.91Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480"
+          ]
+        },
+        "date_creation": "2016-04-14",
+        "date_mise_a_jour": "2026-12-14T10:07:02",
+        "date_mise_a_jour_insee": "2026-10-08T15:56:38",
+        "date_mise_a_jour_rne": "2026-09-29T06:35:56",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1958",
+            "date_de_naissance": "1958-11",
+            "nom": "ROUVIER",
+            "prenoms": "GUILLAUME",
+            "qualite": "Président de SAS",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "finances": {
+          "2025": {
+            "ca": 420085,
+            "resultat_net": -39339
+          }
+        },
+        "nature_juridique": "5710",
+        "nom_complet": "HIBOO",
+        "nom_raison_sociale": "HIBOO",
+        "nombre_etablissements": 3,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "63.91Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "LIEUDIT LA BARRE 28270 LES CHATELETS",
+          "caractere_employeur": "N",
+          "code_postal": "28270",
+          "commune": "28090",
+          "complement_adresse": "LIEUDIT",
+          "date_creation": "2025-08-27",
+          "departement": "28",
+          "etat_administratif": "A",
+          "latitude": "48.6420092296327",
+          "libelle_commune": "LES CHATELETS",
+          "libelle_voie": "LA BARRE",
+          "longitude": "0.998452830185381",
+          "region": "24",
+          "siret": "82002777900033",
+          "tranche_effectif_salarie": "NN"
+        },
+        "siren": "820027779",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "02",
+        "tva": [
+          "FR01820027779"
+        ]
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "820027779",
+      "siret_declare": "82002777900033",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
     "820108793": {
       "candidates": [],
       "confidence": "siret",
@@ -965190,6 +966547,86 @@
       "siret_est_siege": false,
       "strategy": "SIRET publié dans la source"
     },
+    "850621012": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.13Z",
+        "activite_principale_naf25": "58.12Y",
+        "annee_categorie_entreprise": "2024",
+        "annee_tranche_effectif_salarie": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480",
+            "3230"
+          ]
+        },
+        "date_creation": "2019-05-03",
+        "date_mise_a_jour": "2026-12-14T10:44:08",
+        "date_mise_a_jour_insee": "2025-12-06T10:27:41",
+        "date_mise_a_jour_rne": "2026-09-26T01:07:59",
+        "dirigeants": [
+          {
+            "annee_de_naissance": "1977",
+            "date_de_naissance": "1977-09",
+            "nom": "BARAZZUOL",
+            "prenoms": "EDDIE",
+            "qualite": "Directeur Général",
+            "type_dirigeant": "personne physique"
+          },
+          {
+            "annee_de_naissance": "1978",
+            "date_de_naissance": "1978-06",
+            "nom": "SIMON",
+            "prenoms": "LAURENT",
+            "qualite": "Président de SAS",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 2,
+        "etat_administratif": "A",
+        "nature_juridique": "5710",
+        "nom_complet": "GENERATION META",
+        "nom_raison_sociale": "GENERATION META",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.13Z",
+          "activite_principale_naf25": "58.12Y",
+          "adresse": "75 RUE VAUVENARGUES 75018 PARIS",
+          "caractere_employeur": "O",
+          "code_postal": "75018",
+          "commune": "75118",
+          "date_creation": "2019-05-03",
+          "departement": "75",
+          "etat_administratif": "A",
+          "latitude": "48.896769253",
+          "libelle_commune": "PARIS",
+          "libelle_voie": "VAUVENARGUES",
+          "longitude": "2.329987969",
+          "numero_voie": "75",
+          "region": "11",
+          "siret": "85062101200010",
+          "tranche_effectif_salarie": "02",
+          "type_voie": "RUE"
+        },
+        "siren": "850621012",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "02",
+        "tva": [
+          "FR46850621012"
+        ]
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "850621012",
+      "siret_declare": "85062101200010",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
     "850777558": {
       "candidates": [],
       "confidence": "siret",
@@ -977602,6 +979039,67 @@
       "score": 1.0,
       "siren": "904808078",
       "siret_declare": "90480807800011",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "905040317": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "annee_categorie_entreprise": "2024",
+        "categorie_entreprise": "PME",
+        "complements": {
+          "est_entrepreneur_individuel": true
+        },
+        "date_creation": "2021-11-02",
+        "date_mise_a_jour": "2026-12-14T09:30:05",
+        "date_mise_a_jour_insee": "2025-12-06T09:31:23",
+        "date_mise_a_jour_rne": "2026-09-01T13:25:16",
+        "dirigeants": [
+          {
+            "nom": "SIDELNIKOVA",
+            "prenoms": "MARIA",
+            "type_dirigeant": "personne physique"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "nature_juridique": "1000",
+        "nom_complet": "MARIA SIDELNIKOVA (MAAG FRANCE)",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "1 RUE DE LA FERME 92200 NEUILLY-SUR-SEINE",
+          "caractere_employeur": "N",
+          "code_postal": "92200",
+          "commune": "92051",
+          "date_creation": "2021-11-02",
+          "departement": "92",
+          "etat_administratif": "A",
+          "latitude": "48.8769093689178",
+          "libelle_commune": "NEUILLY-SUR-SEINE",
+          "libelle_voie": "DE LA FERME",
+          "longitude": "2.25554720610504",
+          "nom_commercial": "MAAG FRANCE",
+          "numero_voie": "1",
+          "region": "11",
+          "siret": "90504031700018",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "905040317",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN"
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "905040317",
+      "siret_declare": "90504031700018",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
@@ -993380,6 +994878,72 @@
       "score": 1.0,
       "siren": "997250030",
       "siret_declare": "99725003000027",
+      "siret_est_siege": true,
+      "strategy": "SIRET publié dans la source"
+    },
+    "998982763": {
+      "candidates": [],
+      "confidence": "siret",
+      "entreprise": {
+        "activite_principale": "58.14Z",
+        "activite_principale_naf25": "58.13Y",
+        "complements": {
+          "convention_collective_renseignee": true,
+          "liste_idcc": [
+            "1480"
+          ]
+        },
+        "date_creation": "2025-12-19",
+        "date_mise_a_jour": "2026-12-14T10:44:34",
+        "date_mise_a_jour_insee": "2026-02-05T05:15:33",
+        "date_mise_a_jour_rne": "2026-09-28T07:15:09",
+        "dirigeants": [
+          {
+            "denomination": "FINISHERS",
+            "qualite": "Président de SAS",
+            "siren": "891456758",
+            "type_dirigeant": "personne morale"
+          }
+        ],
+        "dirigeants_total": 1,
+        "etat_administratif": "A",
+        "nature_juridique": "5710",
+        "nom_complet": "FINISH LINE MEDIA",
+        "nom_raison_sociale": "FINISH LINE MEDIA",
+        "nombre_etablissements": 1,
+        "nombre_etablissements_ouverts": 1,
+        "section_activite_principale": "J",
+        "siege": {
+          "activite_principale": "58.14Z",
+          "activite_principale_naf25": "58.13Y",
+          "adresse": "20 RUE LORTET 69007 LYON",
+          "caractere_employeur": "O",
+          "code_postal": "69007",
+          "commune": "69387",
+          "date_creation": "2025-12-19",
+          "departement": "69",
+          "etat_administratif": "A",
+          "latitude": "45.7422943427687",
+          "libelle_commune": "LYON",
+          "libelle_voie": "LORTET",
+          "longitude": "4.83896909906173",
+          "numero_voie": "20",
+          "region": "84",
+          "siret": "99898276300018",
+          "tranche_effectif_salarie": "NN",
+          "type_voie": "RUE"
+        },
+        "siren": "998982763",
+        "statut_diffusion": "O",
+        "tranche_effectif_salarie": "NN",
+        "tva": [
+          "FR23998982763"
+        ]
+      },
+      "resolved_at": "2026-12-14",
+      "score": 1.0,
+      "siren": "998982763",
+      "siret_declare": "99898276300018",
       "siret_est_siege": true,
       "strategy": "SIRET publié dans la source"
     },
