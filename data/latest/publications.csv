@@ -1,4 +1,8 @@
 editeur,siret,forme_juridique,departement,type_de_presse,nom_du_titre_de_presse,statut_inscription,demande_en_cours,date_depot_derniere_demande,numero_cppap,date_expiration_inscription,date_derniere_decision,qualification,regime_derogatoire,ajl,url_spel,categorie_publication,sous_categorie_publication
+WE DEMAIN,75005157500033,SARL,75,Service de presse en ligne,wedemain.fr,Non Inscrit,Demande de renouvellement en cours,2026-12-22,2592435,2026-11-30,2024-11-28,,,,http://www.wedemain.fr,,
+UNION SYNDICATS CGT PARIS,78422766200011,SYNDICAT DE SALARIÉS,75,Publication imprimée,Le Travailleur Parisien,Inscrit,,2026-11-26,2506370,2031-12-17,2026-12-17,,Oui,Non,,Autres,Syndicats
+FEDERATION SYNDICALE UNITAIRE SD65,45228712100019,SYNDICAT DE SALARIÉS,65,Publication imprimée,FSU INFOS 65,Inscrit,,,2506760,2031-12-17,2026-12-17,,Oui,Non,,Autres,Syndicats
+SURVIE,34406219500062,ASSOCIATION DÉCLARÉE,75,Publication imprimée,Décolonisons,Inscrit,,,2587632,2031-12-17,2026-12-17,,Non,Non,,Information générale et politique,"Débats d'idées, politique et défense de cause"
 CENTRE NATIONAL HOSPITALIER D'INFORMATION SUR LE MEDICAMENT,,ASSOCIATION,75,Publication imprimée,DOSSIER DU CNHIM Revue d'évaluation thérapeutique,Non Inscrit,,,2582049,2026-12-18,2025-12-18,,,,,,
 ASSOCIATION POUR LA SAUVEGARDE DU PATRIMOINE CULTUREL DES JUIFS D'EGYPTE ( ASPCJE ),,UNE ASSOCIATION SANS SIRET OU UN GROUPEMENT SANS PERSONNALITÉ JURIDIQUE,75,Publication imprimée,NAHAR MISRAÏM  - Bulletin de l'Association pour la Sauvegarde du Patrimoine Culturel des Juifs d'Egypte,Inscrit,Admis sous-réserve,2026-11-27,2587774,2031-12-17,2026-12-17,,Non,Non,,Presse culturelle scientifique et jeunesse,"Histoire, archéologie et généalogie"
 ASSOCIATION NATIONALE DES CROIX DE GUERRE ET DE LA VALEUR MILITAIRE - A.N.C.G.V.M.,,UNE ASSOCIATION SANS SIRET OU UN GROUPEMENT SANS PERSONNALITÉ JURIDIQUE,75,Publication imprimée,CROIX DE GUERRE ET VALEUR MILITAIRE,Inscrit,,2026-11-27,2506885,2031-12-17,2026-12-17,,Oui,Non,,Autres,Anciens combattants
@@ -275,7 +279,6 @@ QUILTMANIA,,SARL,44,Publication imprimée,QUILTMANIA,Non Inscrit,,,2589785,2026-
 ACTU 44,,ASSOCIATION,44,Service de presse en ligne,actu44.fr,Non Inscrit,Demande de renouvellement en cours,2026-11-30,2592737,2026-11-30,2023-11-30,,,,http://www.actu44.fr,,
 EMPREINTE SXM,78951953500015,SARL,,Service de presse en ligne,le97150.fr,Non Inscrit,,,2595011,2026-11-30,2022-11-24,,,,http://www.le97150.fr,,
 SCRINEO,78843514700012,SAS,75,Publication imprimée,PUZZLE - La revue d'actu,Non Inscrit,,,2595360,2026-11-30,2024-11-07,,,,,,
-WE DEMAIN,75005157500033,SARL,75,Service de presse en ligne,wedemain.fr,Non Inscrit,,2026-11-18,2592435,2026-11-30,2024-11-28,,,,http://www.wedemain.fr,,
 ENFANTS DU MEKONG,,ASSOCIATION,92,Publication imprimée,ASIE REPORTAGES,Non Inscrit,,,2580989,2026-11-30,2021-11-18,,,,,,
 JGP MEDIA,80529678700031,SAS,75,Service de presse en ligne,lejournaldugrandparis.fr,Non Inscrit,,,2592555,2026-11-30,2021-11-25,,,,http://www.lejournaldugrandparis.fr,,
 SYNDICAT NATIONAL UNITAIRE DE L'ENSEIGNEMENT PROFESSIONNEL,,,38,Publication imprimée,SNEP-FSU - Bulletin d'informations syndicales de l'Académie de Grenoble,Non Inscrit,,,2505919,2026-11-30,2021-11-18,,,,,,
@@ -396,7 +399,6 @@ COMITE INTERNATIONAL CONTRE LA REPRESSION,,ASSOCIATION,75,Publication imprimée,
 ASSOCIATION DES MAIRES DE FRANCE,78471845400027,,75,Publication imprimée,MAIRES DE FRANCE - Le magazine des maires et présidents d'intercommunalités,Non Inscrit,Demande de renouvellement en cours,2026-11-27,2584411,2026-04-30,2021-04-29,,,,,,
 DIVERTI EDITIONS,49031736900026,SAS,86,Publication imprimée,PASSION SCRAPBOOKING,Non Inscrit,Demande de renouvellement en cours,2026-11-27,2587087,2026-04-30,2021-06-03,,,,,,
 PUBLICATIONS ADMINISTRER,70205134300060,SARL,75,Publication imprimée,ADMINISTRER,Non Inscrit,Demande de renouvellement en cours,2026-11-27,2579293,2026-03-31,2025-03-20,,,,,,
-UNION DES SYNDICATS CGT DE PARIS,78422766200011,,75,Publication imprimée,LE TRAVAILLEUR PARISIEN,Non Inscrit,Demande de renouvellement en cours,2026-11-26,2506370,2026-01-31,2021-01-07,,,,,,
 PUBLIMAG,,SARL,92,Publication imprimée,INFORMATIONS ENTREPRISE,Non Inscrit,Demande de renouvellement en cours,2026-11-26,2588182,2026-06-30,2021-07-01,,,,,,
 MUTUALE,77536988700242,MUTUELLE,41,Publication imprimée,Mutuale et Vous - Le magazine de celles et ceux qui font vivre la mutuelle,Inscrit,Première demande en cours,2026-11-26,2600008,2031-11-12,2026-11-12,,Oui,Non,,Autres,Mutuelles
 ARCHEVECHE DE STRASBOURG,,,67,Publication imprimée,CARREFOURS D'ALSACE - Le mensuel du Diocèse de Strasbourg,Non Inscrit,Demande de renouvellement en cours,2026-11-26,2580766,2026-09-30,2021-09-23,,,,,,
@@ -1189,12 +1191,10 @@ FEDERATION NATIONALE DES TRAVAILLEURS DE L'ETAT CGT,78431183900020,,93,Publicati
 UNION DES FÉDÉRATIONS ARBORICOLES ET APICOLES D'ALSACE ET DE MOSELLE - UFAM,32574218700033,ASSOCIATION,67,Publication imprimée,FRUITS ET ABEILLES,Non Inscrit,Demande de renouvellement en cours,,2587779,2026-03-31,2021-04-29,,,,,,
 ASSOCIATION DE LA PROCURE SAINT NICOLAS DU CHARDONNET,42874063300022,,75,Publication imprimée,LE CHARDONNET,Non Inscrit,Demande de renouvellement en cours,,2587731,2026-03-31,2021-03-04,,,,,,
 COMITE NATIONAL DE TOURISME EQUESTRE (CNTE),78422672200048,ASSOCIATION,41,Publication imprimée,L'ESTAFETTE,Non Inscrit,Nouvel examen d’un renouvellement en cours,,2586918,2026-03-19,2026-03-19,,,,,,
-ASSOCIATION SURVIE,34406219500062,,75,Publication imprimée,DECOLONISONS !,Non Inscrit,Demande de renouvellement en cours,,2587632,2026-02-28,2021-04-15,,,,,,
 CHAMBRE SYNDICALE DES COCHERS CHAUFFEURS CGT-TAXIS,78445033000013,,75,Publication imprimée,LE REVEIL DES COCHERS CHAUFFEURS,Inscrit,Demande de renouvellement en cours,,2507479,2031-05-21,2026-05-21,,Oui,Non,,,
 EDITIONS RETRO LOISIRS,79786602700015,SARL,81,Publication imprimée,MOTO CROSS D'HIER,Non Inscrit,Demande de renouvellement en cours,,2585682,2026-02-28,2021-03-30,,,,,,
 JP EDITIONS,40391170400035,SARL,93,Publication imprimée,KART MAG,Non Inscrit,Demande de renouvellement en cours,,2584341,2026-02-28,2024-02-15,,,,,,
 SYNDICAT CGT DE L'ARSENAL DE BREST,31662032700015,,29,Publication imprimée,L'OA,Non Inscrit,Demande de renouvellement en cours,,2507819,2026-02-28,2021-03-30,,,,,,
-FSU - SECTION DEPARTEMENTALE HAUTES PYRENEES,45228712100019,,65,Publication imprimée,FSU INFOS 65,Non Inscrit,Demande de renouvellement en cours,,2506760,2026-02-28,2021-03-04,,,,,,
 LE PARISIEN LIBERE,33289035900323,SAS,75,Publication imprimée,AUJOURD'HUI EN FRANCE,Non Inscrit,Demande de renouvellement en cours,,2580333,2026-02-28,2021-04-15,,,,,,
 L' AMITIE FRANCO-TCHECOSLOVAQUE,53978294600021,ASSOCIATION,75,Publication imprimée,L'AMITIE FRANCO-TCHECO-SLOVAQUE,Non Inscrit,Demande de renouvellement en cours,,2588451,2026-02-28,2021-04-15,,,,,,
 ETUDES THEOLOGIQUES ET RELIGIEUSES,77603219500013,ASSOCIATION,34,Publication imprimée,ETUDES THEOLOGIQUES ET RELIGIEUSES,Non Inscrit,Demande de renouvellement en cours,,2581187,2026-01-31,2025-01-30,,,,,,
@@ -25269,7 +25269,7 @@ PUBLICATIONS AGORA FRANCE,39967180900081,SARL,75,Service de presse en ligne,Agor
 GLOBAL MEDIA SANTE,42242206300079,SAS,92,Service de presse en ligne,larevuedupraticien.fr,Inscrit,,,2590254,2030-02-28,2025-05-22,DISPOSITIF_FISCAL_39_BIS_B,Non,Non,http://www.larevuedupraticien.fr,,
 HCR,41953946500080,SAS,01,Service de presse en ligne,hebdo-ardeche.fr,Inscrit,,,2593975,2029-07-31,2024-06-27,IPG,Non,Non,https://www.hebdo-ardeche.fr/,,
 HCR,41953946500080,SAS,01,Service de presse en ligne,lavoixdelain.fr,Inscrit,,,2593976,2029-07-31,2024-06-27,IPG,Non,Non,https://www.lavoixdelain.fr/,,
-SO PRESS,44539119600075,SAS,75,Service de presse en ligne,society-magazine.fr,Inscrit,,,2592826,2030-09-30,2025-09-25,,Non,Non,https://www.society-magazine.fr,,
+SO PRESS,44539119600075,SAS,75,Service de presse en ligne,society-magazine.fr,Inscrit,,,2592826,2030-09-30,2025-09-25,DISPOSITIF_FISCAL_39_BIS_A,Non,Non,https://www.society-magazine.fr,,
 LIEN HORTICOLE,91642019300077,SAS,34,Service de presse en ligne,lienhorticole.fr,Inscrit,,,2594814,2027-01-31,2022-01-20,DISPOSITIF_FISCAL_39_BIS_B,Non,Non,http://www.lienhorticole.fr,,
 SOCIETE D'EXPLOITATION D'UN SERVICE D'INFORMATION SESI,41291621500079,SNC,92,Service de presse en ligne,cnews.fr,Inscrit,,,2594869,2029-03-31,2024-05-30,IPG,Non,Non,http://www.cnews.fr,,
 GLOBAL MEDIA SANTE,42242206300079,SAS,92,Service de presse en ligne,concourspluripro.fr,Inscrit,,,2594015,2029-09-30,2025-05-22,DISPOSITIF_FISCAL_39_BIS_B,Non,Non,https://www.concourspluripro.fr,,
